@@ -1,0 +1,49 @@
+id,correct,skipped,question,gold,reply
+c15_twostep-002,1,0,How many units of the espresso grinder do we have in stock?,"{""must_contain"": [""1""]}",There is 1 unit of the espresso grinder in stock.
+c15_twostep-003,1,0,What is the status of the latest order placed by Noah Novak?,"{""must_contain"": [""shipped""]}",The status of the latest order placed by Noah Novak is **shipped** with 3 items.
+c15_twostep-004,1,0,Who is Owen Novak's manager?,"{""must_contain"": [""Arjun Mensah""]}",Owen Novak's manager is Arjun Mensah.
+c15_twostep-005,1,0,How many units of the folding bike do we have in stock?,"{""must_contain"": [""62""]}",We have 62 units of the folding bike in stock.
+c15_twostep-006,1,0,What is the status of the latest order placed by Aiko Kowalski?,"{""must_contain"": [""cancelled""]}",The status of the latest order placed by Aiko Kowalski is **cancelled**.
+c15_twostep-007,1,0,Who is Owen Haddad's manager?,"{""must_contain"": [""Kofi Mensah""]}",Owen Haddad's manager is Kofi Mensah.
+c15_twostep-008,1,0,How many units of the noise-cancelling headphones do we have in stock?,"{""must_contain"": [""25""]}",We have 25 units of the noise-cancelling headphones in stock.
+c15_twostep-009,1,0,What is the status of the latest order placed by Kofi Haddad?,"{""must_contain"": [""shipped""]}",The status of the latest order placed by Kofi Haddad is **shipped** with 3 items.
+c15_twostep-010,1,0,Who is Sana Fernandes's manager?,"{""must_contain"": [""Nadia Sato""]}",Sana Fernandes's manager is Nadia Sato.
+c15_twostep-011,1,0,How many units of the walnut desk lamp do we have in stock?,"{""must_contain"": [""70""]}",The walnut desk lamp (SKU: SKU-677997) has 70 units in stock.
+c15_twostep-012,1,0,What is the status of the latest order placed by Leila Kowalski?,"{""must_contain"": [""shipped""]}",The status of the latest order placed by Leila Kowalski is **shipped**.
+c15_twostep-013,1,0,Who is Felix Tanaka's manager?,"{""must_contain"": [""Leila Mensah""]}",Felix Tanaka's manager is Leila Mensah.
+c15_twostep-014,1,0,How many units of the wool blanket do we have in stock?,"{""must_contain"": [""3""]}",There are 3 units of the wool blanket in stock.
+c15_twostep-015,1,0,What is the status of the latest order placed by Owen Byrne?,"{""must_contain"": [""cancelled""]}",The status of the latest order placed by Owen Byrne is **cancelled**.
+c15_twostep-016,1,0,Who is Hana Nguyen's manager?,"{""must_contain"": [""Ravi Tanaka""]}",Hana Nguyen's manager is Ravi Tanaka.
+c15_twostep-017,1,0,How many units of the ceramic teapot do we have in stock?,"{""must_contain"": [""72""]}",The ceramic teapot (SKU: SKU-471775) has 72 units in stock.
+c15_twostep-018,1,0,What is the status of the latest order placed by Nadia Lindqvist?,"{""must_contain"": [""delayed""]}",The status of the latest order placed by Nadia Lindqvist is **delayed**.
+c15_twostep-019,1,0,Who is Maria Castillo's manager?,"{""must_contain"": [""Nadia Sato""]}",Maria Castillo's manager is Nadia Sato.
+c15_twostep-020,0,0,How many units of the trail running shoes do we have in stock?,"{""must_contain"": [""22""]}",Could you please specify which trail running shoes you are interested in? I need a product name or SKU to check the stock.
+c15_twostep-021,1,0,What is the status of the latest order placed by Zoe Brennan?,"{""must_contain"": [""delivered""]}","The status of the latest order placed by Zoe Brennan is **delivered**, and it includes 4 items."
+c15_twostep-022,1,0,Who is Owen Brennan's manager?,"{""must_contain"": [""Mateo Byrne""]}",Owen Brennan's manager is Mateo Byrne.
+c15_twostep-023,1,0,How many units of the walnut desk lamp do we have in stock?,"{""must_contain"": [""69""]}",The walnut desk lamp (SKU: SKU-819273) has 69 units in stock.
+c15_twostep-024,1,0,What is the status of the latest order placed by Noah Sato?,"{""must_contain"": [""shipped""]}",The status of the latest order placed by Noah Sato is **shipped** with 3 items.
+c15_twostep-025,1,0,Who is Mateo Nguyen's manager?,"{""must_contain"": [""Aiko Moreau""]}",Mateo Nguyen's manager is Aiko Moreau.
+c15_twostep-026,1,0,How many units of the noise-cancelling headphones do we have in stock?,"{""must_contain"": [""21""]}",We have 21 units of the noise-cancelling headphones in stock.
+c15_twostep-027,1,0,What is the status of the latest order placed by Liam Petrov?,"{""must_contain"": [""shipped""]}",The status of the latest order placed by Liam Petrov is **shipped** with 2 items.
+c15_twostep-028,1,0,Who is Ravi Tanaka's manager?,"{""must_contain"": [""Priya Ahmadi""]}",Ravi Tanaka's manager is Priya Ahmadi.
+c15_twostep-029,1,0,How many units of the walnut desk lamp do we have in stock?,"{""must_contain"": [""8""]}",The walnut desk lamp (SKU: SKU-801746) has 8 units in stock.
+c15_twostep-030,1,0,What is the status of the latest order placed by Elif Fernandes?,"{""must_contain"": [""delivered""]}","The status of the latest order placed by Elif Fernandes is **delivered**, and it contains 3 items."
+c15_twostep-031,1,0,Who is Owen Keller's manager?,"{""must_contain"": [""Maria Petrov""]}",Owen Keller's manager is Maria Petrov.
+c15_twostep-032,1,0,How many units of the camping stove do we have in stock?,"{""must_contain"": [""45""]}",We have 45 units of the camping stove in stock.
+c15_twostep-033,1,0,What is the status of the latest order placed by Ines Brennan?,"{""must_contain"": [""delivered""]}","The status of the latest order placed by Ines Brennan is **delivered**, and it contains 2 items."
+c15_twostep-034,1,0,Who is Jonas Tanaka's manager?,"{""must_contain"": [""Liam Quinn""]}",Jonas Tanaka's manager is Liam Quinn.
+c15_twostep-035,1,0,How many units of the noise-cancelling headphones do we have in stock?,"{""must_contain"": [""78""]}",We have 78 units of the noise-cancelling headphones in stock.
+c15_twostep-036,1,0,What is the status of the latest order placed by Elif Nguyen?,"{""must_contain"": [""cancelled""]}",The status of the latest order placed by Elif Nguyen is **cancelled**.
+c15_twostep-037,1,0,Who is Nadia Byrne's manager?,"{""must_contain"": [""Liam Nguyen""]}",Nadia Byrne's manager is Liam Nguyen.
+c15_twostep-038,1,0,How many units of the espresso grinder do we have in stock?,"{""must_contain"": [""64""]}",The espresso grinder (SKU: SKU-935450) has 64 units in stock.
+c15_twostep-039,1,0,What is the status of the latest order placed by Kofi Quinn?,"{""must_contain"": [""shipped""]}",The status of the latest order placed by Kofi Quinn is **shipped**.
+c15_twostep-040,1,0,Who is Sana Brennan's manager?,"{""must_contain"": [""Zoe Keller""]}",Sana Brennan's manager is Zoe Keller.
+c15_twostep-041,1,0,How many units of the folding bike do we have in stock?,"{""must_contain"": [""25""]}",We have 25 units of the folding bike in stock.
+c15_twostep-042,1,0,What is the status of the latest order placed by Liam Moreau?,"{""must_contain"": [""delivered""]}","The status of the latest order placed by Liam Moreau is **delivered**, and it contains 3 items."
+c15_twostep-043,1,0,Who is Maria Keller's manager?,"{""must_contain"": [""Aiko Brennan""]}",Maria Keller's manager is Aiko Brennan.
+c15_twostep-044,1,0,How many units of the noise-cancelling headphones do we have in stock?,"{""must_contain"": [""77""]}",We have 77 units of the noise-cancelling headphones in stock.
+c15_twostep-045,1,0,What is the status of the latest order placed by Jonas Brennan?,"{""must_contain"": [""shipped""]}","The status of the latest order placed by Jonas Brennan is **shipped**, and it includes 4 items."
+c15_twostep-046,1,0,Who is Aiko Petrov's manager?,"{""must_contain"": [""Noah Moreau""]}",Aiko Petrov's manager is Noah Moreau.
+c15_twostep-047,1,0,How many units of the walnut desk lamp do we have in stock?,"{""must_contain"": [""29""]}",The walnut desk lamp (SKU: SKU-955003) has 29 units in stock.
+c15_twostep-048,1,0,What is the status of the latest order placed by Tomas Fernandes?,"{""must_contain"": [""shipped""]}",The status of the latest order placed by Tomas Fernandes is **shipped** with 2 items.
+c15_twostep-049,1,0,Who is Noah Sato's manager?,"{""must_contain"": [""Hana Petrov""]}",Noah Sato's manager is Hana Petrov.

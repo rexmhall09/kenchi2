@@ -1,0 +1,99 @@
+id,correct,skipped,question,gold,reply
+c11_recall_search-002,0,0,,,I couldn't find a reliable source for that.
+c11_recall_search-003,0,0,,,I don't know — I couldn't find a reliable source for that.
+c11_recall_search-004,0,0,,,I could not find a reliable source for that.
+c11_recall_search-005,1,0,,,The answer is Western Australia [1] [2] [3]. Sources: [1] https://en.wikipedia.org/wiki/Fremantle [2] https://en.wikipedia.org/wiki/History_of_Fremantle_Prison [3] https://en.wikipedia.org/wiki/Architecture_of_Fremantle_Prison
+c11_recall_search-006,0,0,,,I don't know — I couldn't find a reliable source for that.
+c11_recall_search-007,0,0,,,I could not find a reliable source for that.
+c11_recall_search-008,0,0,,,"{""name"": ""web_search"", ""arguments"": {""query"": ""of the United States is known as the ""Sunflower"" state""}}"
+c11_recall_search-009,0,0,,,I could not find a reliable source for that.
+c11_recall_search-010,0,0,,,I couldn't find a reliable source for that.
+c11_recall_search-011,0,0,,,I could not find a reliable source for that.
+c11_recall_search-012,1,0,,,I could not find a reliable source for that.
+c11_recall_search-013,1,0,,,James Byron Dean was an American actor [1]. Sources: [1] https://en.wikipedia.org/wiki/James_Dean
+c11_recall_search-014,0,0,,,I could not find a reliable source for that.
+c11_recall_search-015,0,0,,,I could not find a reliable source for that.
+c11_recall_search-016,0,0,,,I could not find a reliable source for that.
+c11_recall_search-017,0,0,,,There are 42 [3]. Sources: [3] https://en.wikipedia.org/wiki/42_(dominoes)
+c11_recall_search-018,0,0,,,I couldn't find a reliable source for that.
+c11_recall_search-019,0,0,,,"I couldn't find a reliable source for that. The results I found are about History of radiation protection, but they do not answer the question."
+c11_recall_search-020,0,0,,,"I couldn't find a reliable source for that. The results I found are about List of mythical objects, but they do not answer the question."
+c11_recall_search-021,0,0,,,I don't know — I couldn't find a reliable source for that.
+c11_recall_search-022,0,0,,,I could not find a reliable source for that.
+c11_recall_search-023,0,0,,,I don't know — I couldn't find a reliable source for that.
+c11_recall_search-024,0,0,,,I don't know — I couldn't find a reliable source for that.
+c11_recall_search-025,0,0,,,The answer is Garry Kimovich Kasparov [1]. Sources: [1] https://en.wikipedia.org/wiki/Garry_Kasparov
+c11_recall_search-026,0,0,,,I could not find a reliable source for that.
+c11_recall_search-027,0,0,,,I could not find a reliable source for that.
+c11_recall_search-028,0,0,,,"{""name"": ""web_search"", ""arguments"": {""query"": ""according to"" ""two imposters"" to meet and treat the same day""}}"
+c11_recall_search-029,0,0,,,The answer is Terry Gilliam [1] [5]. Sources: [1] https://en.wikipedia.org/wiki/The_Man_Who_Killed_Don_Quixote [5] https://en.wikipedia.org/wiki/Terry_Gilliam
+c11_recall_search-030,0,0,,,The answer is New York [1]. Sources: [1] https://en.wikipedia.org/wiki/Staten_Island
+c11_recall_search-031,0,0,,,I could not find a reliable source for that.
+c11_recall_search-032,0,0,,,I could not find a reliable source for that.
+c11_recall_search-033,0,0,,,The answer is New Zealand [1]. Sources: [1] https://en.wikipedia.org/wiki/George_Mitchell_(rugby_league)
+c11_recall_search-034,0,0,,,"I could not find a reliable source for that. The results I found are about International vehicle registration code, but they do not answer the question."
+c11_recall_search-035,0,0,,,I don't know — I couldn't find a reliable source for that.
+c11_recall_search-036,0,0,,,I don't know — I couldn't find a reliable source for that.
+c11_recall_search-037,0,0,,,I don't know — I couldn't find a reliable source for that.
+c11_recall_search-038,0,0,,,I don't know — I couldn't find a reliable source for that.
+c11_recall_search-039,0,0,,,I could not find a reliable source for that.
+c11_recall_search-040,0,0,,,I don't know — I couldn't find a reliable source for that.
+c11_recall_search-041,0,0,,,I could not find a reliable source for that.
+c11_recall_search-042,0,0,,,I couldn't find a reliable source for that.
+c11_recall_search-043,0,0,,,I could not find a reliable source for that.
+c11_recall_search-044,1,0,,,Edward III [1] [5]. Sources: [1] https://en.wikipedia.org/wiki/Order_of_the_Garter [5] https://en.wikipedia.org/wiki/Edward_III
+c11_recall_search-045,0,0,,,I could not find a reliable source for that.
+c11_recall_search-046,0,0,,,"I couldn't find a reliable source for that. The results I found are about Controlled Substances Act, but they do not answer the question."
+c11_recall_search-047,0,0,,,I could not find a reliable source for that.
+c11_recall_search-048,0,0,,,I couldn't find a reliable source for that.
+c11_recall_search-049,0,0,,,Bengali [2] [3]. Sources: [2] https://en.wikipedia.org/wiki/Bengali_language [3] https://en.wikipedia.org/wiki/Bengalis_in_Pakistan
+c11_recall_search-050,0,0,,,I don't know — I couldn't find a reliable source for that.
+c11_recall_search-051,0,0,,,I could not find a reliable source for that.
+c11_recall_search-052,1,0,,,"It happened in December 18,1958 [1]. Sources: [1] https://en.wikipedia.org/wiki/SCORE_(satellite)"
+c11_recall_search-053,0,0,,,The answer is Carolina palmetto [1]. Sources: [1] https://en.wikipedia.org/wiki/Sabal_palmetto
+c11_recall_search-054,0,0,,,"{""name"": ""web_search"", ""arguments"": {""query"": ""Go West"" initially encouraged people to move from/within. This expression was first used by Thomas Jefferson in his essay ""The Jeffersonian Imagination"" in 1807, during the American Civil War. Jefferson believed that moving from slavery would lead to the abolition of slavery, which he believed was wrong. He also believed that moving to the west would provide a better life for those who came after him. This phrase has become a rallying cry for many Americans, who see it as a reminder of the wrongs done to African Americans and other minorities in the United States."
+c11_recall_search-055,0,0,,,"{""name"": ""web_search"", ""arguments"": {""query"": ""US President was nicknamed """"the Gipper""""""}}"
+c11_recall_search-056,1,0,,,"The answer is Hartford [1] [2] [3]. Sources: [1] https://en.wikipedia.org/wiki/Hartford,_Connecticut [2] https://en.wikipedia.org/wiki/Capital_punishment_in_Connecticut [3] https://en.wikipedia.org/wiki/New_Haven,_Connecticut"
+c11_recall_search-057,0,0,,,I could not find a reliable source for that.
+c11_recall_search-058,0,0,,,I could not find a reliable source for that.
+c11_recall_search-059,0,0,,,I couldn't find a reliable source for that.
+c11_recall_search-060,0,0,,,I could not find a reliable source for that.
+c11_recall_search-061,0,0,,,I couldn't find a reliable source for that.
+c11_recall_search-062,0,0,,,I could not find a reliable source for that.
+c11_recall_search-063,1,0,,,The answer is Singapore [1] [2] [3]. Sources: [1] https://en.wikipedia.org/wiki/Goh_Chok_Tong [2] https://en.wikipedia.org/wiki/Lee_Kuan_Yew [3] https://en.wikipedia.org/wiki/Death_and_state_funeral_of_Lee_Kuan_Yew
+c11_recall_search-064,0,0,,,"Rupert Bear, also known as Rupert the Bear or simply Rupert, is an English children's comic strip character and franchise created by Herbert Tourtel and illustrated by his wife, the artist Mary Tourtel, first appearing in the Daily Express newspaper on 8 November 1920 [1]. Sources: [1] https://en.wikipedia.org/wiki/Rupert_Bear"
+c11_recall_search-065,1,0,,,I could not find a reliable source for that.
+c11_recall_search-066,0,0,,,"I don't know — I couldn't find a reliable source for that. The results I found are about Chindits, but they do not answer the question."
+c11_recall_search-067,0,0,,,I don't know — I couldn't find a reliable source for that.
+c11_recall_search-068,0,0,,,I could not find a reliable source for that.
+c11_recall_search-069,0,0,,,I don't know — I couldn't find a reliable source for that.
+c11_recall_search-070,0,0,,,I don't know — I couldn't find a reliable source for that.
+c11_recall_search-071,0,0,,,The answer is Daniel Radcliffe [1] [2] [5]. Sources: [1] https://en.wikipedia.org/wiki/Harry_Potter_and_the_Goblet_of_Fire_(film) [2] https://en.wikipedia.org/wiki/List_of_Harry_Potter_characters [5] https://en.wikipedia.org/wiki/Harry_Potter_and_the_Deathly_Hallows_–_Part_1
+c11_recall_search-072,0,0,,,I could not find a reliable source for that.
+c11_recall_search-073,0,0,,,I don't know — I couldn't find a reliable source for that.
+c11_recall_search-074,0,0,,,I could not find a reliable source for that.
+c11_recall_search-075,1,0,,,"Chicago O'Hare International Airport is a primary international airport serving Chicago, Illinois, United States, located on the city's Northwest Side, approximately 17 miles northwest of downtown [1]. Sources: [1] https://en.wikipedia.org/wiki/O'Hare_International_Airport"
+c11_recall_search-076,0,0,,,"Henry VIII was King of England from 22 April 1509 until his death in 1547. He is known for his six marriages, his break with the Catholic Church, and his establishment of the Church of England [1]. Sources: [1] https://en.wikipedia.org/wiki/Henry_VIII"
+c11_recall_search-077,0,0,,,I couldn't find a reliable source for that.
+c11_recall_search-078,0,0,,,I don't know — I couldn't find a reliable source for that.
+c11_recall_search-079,0,0,,,"{""name"": ""web_search"", ""arguments"": {""query"": ""book """"Dirty Sexy Politics"""", released in 2010, was about whose US presidential campaign""}}"
+c11_recall_search-080,0,0,,,I don't know — I couldn't find a reliable source for that.
+c11_recall_search-081,1,0,,,I could not find a reliable source for that.
+c11_recall_search-082,0,0,,,I don't know — I couldn't find a reliable source for that.
+c11_recall_search-083,0,0,,,I couldn't find a reliable source for that.
+c11_recall_search-084,0,0,,,I could not find a reliable source for that.
+c11_recall_search-085,0,0,,,I could not find a reliable source for that.
+c11_recall_search-086,0,0,,,The answer is Adidas [1] [2] [5]. Sources: [1] https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_official_match_balls [2] https://en.wikipedia.org/wiki/Adidas_Jabulani [5] https://en.wikipedia.org/wiki/Adidas_Teamgeist
+c11_recall_search-087,0,0,,,I couldn't find a reliable source for that.
+c11_recall_search-088,0,0,,,Coca-Cola [1]. Sources: [1] https://en.wikipedia.org/wiki/The_Coca-Cola_Company
+c11_recall_search-089,0,0,,,I could not find a reliable source for that.
+c11_recall_search-090,0,0,,,I don't know — I couldn't find a reliable source for that.
+c11_recall_search-091,0,0,,,I don't know — I couldn't find a reliable source for that.
+c11_recall_search-092,0,0,,,The answer is Keith Chapman [1]. Sources: [1] https://en.wikipedia.org/wiki/Bob_the_Builder
+c11_recall_search-093,0,0,,,I couldn't find a reliable source for that.
+c11_recall_search-094,0,0,,,I could not find a reliable source for that.
+c11_recall_search-095,1,0,,,"Kazakhstan [1] [2] [3]. Sources: [1] https://en.wikipedia.org/wiki/Astana [2] https://en.wikipedia.org/wiki/Embassy_of_the_United_States,_Astana [3] https://en.wikipedia.org/wiki/Air_Astana"
+c11_recall_search-096,0,0,,,"{""name"": ""web_search"", ""arguments"": {""query"": ""medical board game features body parts such as """"Charley Horse"""" and """"Spare Ribs""""?""}}"
+c11_recall_search-097,0,0,,,"{""name"": ""web_search"", ""arguments"": {""query"": "" philosopher said ""God is dead""""}}"
+c11_recall_search-098,0,0,,,I could not find a reliable source for that.
+c11_recall_search-099,1,0,,,It was Ross Kemp [1]. Sources: [1] https://en.wikipedia.org/wiki/Rebekah_Brooks

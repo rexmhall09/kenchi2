@@ -1,0 +1,65 @@
+model,category,correct,n,percent,ci95_low,ci95_high,ids
+Kenchi 1,c01_recall,14,198,7.1,4.3,11.5,common ids
+Kenchi 1,c02_mmlu,17,198,8.6,5.4,13.3,common ids
+Kenchi 1,c03_csqa,6,150,4.0,1.8,8.5,common ids
+Kenchi 1,c04_arith,1,198,0.5,0.1,2.8,common ids
+Kenchi 1,c05_gsm8k,1,75,1.3,0.2,7.2,common ids
+Kenchi 1,c05_gsm8k,1,150,0.7,0.1,3.7,full set
+Kenchi 1,c06_algebra,0,100,0.0,0.0,3.7,common ids
+Kenchi 1,c07_logic,0,75,0.0,0.0,4.9,common ids
+Kenchi 1,c07_logic,2,150,1.3,0.4,4.7,full set
+Kenchi 1,c08_squad,49,200,24.5,19.1,30.9,common ids
+Kenchi 1,c09_instruct,1,82,1.2,0.2,6.6,common ids
+Kenchi 1,c10_longctx,0,0,,,,common ids
+Kenchi 1,c11_recall_search,12,98,12.2,7.1,20.2,common ids
+Kenchi 1,c12_calc,25,98,25.5,17.9,35.0,common ids
+Kenchi 1,c12b_calc_notool,0,76,0.0,0.0,4.8,common ids
+Kenchi 1,c12b_calc_notool,0,100,0.0,0.0,3.7,full set
+Kenchi 1,c13_bfcl,86,198,43.4,36.7,50.4,common ids
+Kenchi 1,c14_toolresult,0,98,0.0,0.0,3.8,common ids
+Kenchi 1,c15_twostep,0,48,0.0,0.0,7.4,common ids
+Kenchi 1,c16_honesty,29,40,72.5,57.2,83.9,common ids
+Kenchi 2,c01_recall,0,198,0.0,0.0,1.9,common ids
+Kenchi 2,c02_mmlu,21,198,10.6,7.0,15.7,common ids
+Kenchi 2,c03_csqa,28,150,18.7,13.2,25.7,common ids
+Kenchi 2,c04_arith,19,198,9.6,6.2,14.5,common ids
+Kenchi 2,c05_gsm8k,1,75,1.3,0.2,7.2,common ids
+Kenchi 2,c05_gsm8k,2,150,1.3,0.4,4.7,full set
+Kenchi 2,c06_algebra,0,100,0.0,0.0,3.7,common ids
+Kenchi 2,c07_logic,3,75,4.0,1.4,11.1,common ids
+Kenchi 2,c07_logic,3,150,2.0,0.7,5.7,full set
+Kenchi 2,c08_squad,50,200,25.0,19.5,31.4,common ids
+Kenchi 2,c09_instruct,2,82,2.4,0.7,8.5,common ids
+Kenchi 2,c10_longctx,9,60,15.0,8.1,26.1,common ids
+Kenchi 2,c11_recall_search,12,98,12.2,7.1,20.2,common ids
+Kenchi 2,c12_calc,98,98,100.0,96.2,100.0,common ids
+Kenchi 2,c12b_calc_notool,0,76,0.0,0.0,4.8,common ids
+Kenchi 2,c12b_calc_notool,0,100,0.0,0.0,3.7,full set
+Kenchi 2,c13_bfcl,15,198,7.6,4.6,12.1,common ids
+Kenchi 2,c14_toolresult,34,98,34.7,26.0,44.5,common ids
+Kenchi 2,c15_twostep,15,48,31.2,19.9,45.3,common ids
+Kenchi 2,c16_honesty,4,40,10.0,4.0,23.1,common ids
+"Gemma 4 E2B 4-bit, thinking off",c01_recall,77,198,38.9,32.4,45.8,common ids
+"Gemma 4 E2B 4-bit, thinking off",c02_mmlu,121,198,61.1,54.2,67.6,common ids
+"Gemma 4 E2B 4-bit, thinking off",c03_csqa,96,150,64.0,56.1,71.2,common ids
+"Gemma 4 E2B 4-bit, thinking off",c04_arith,190,198,96.0,92.2,97.9,common ids
+"Gemma 4 E2B 4-bit, thinking off",c05_gsm8k,62,75,82.7,72.6,89.6,common ids
+"Gemma 4 E2B 4-bit, thinking off",c06_algebra,98,100,98.0,93.0,99.4,common ids
+"Gemma 4 E2B 4-bit, thinking off",c07_logic,69,75,92.0,83.6,96.3,common ids
+"Gemma 4 E2B 4-bit, thinking off",c08_squad,169,200,84.5,78.8,88.9,common ids
+"Gemma 4 E2B 4-bit, thinking off",c09_instruct,57,82,69.5,58.9,78.4,common ids
+"Gemma 4 E2B 4-bit, thinking off",c10_longctx,60,60,100.0,94.0,100.0,common ids
+"Gemma 4 E2B 4-bit, thinking off",c11_recall_search,51,98,52.0,42.3,61.7,common ids
+"Gemma 4 E2B 4-bit, thinking off",c12_calc,98,98,100.0,96.2,100.0,common ids
+"Gemma 4 E2B 4-bit, thinking off",c12b_calc_notool,17,76,22.4,14.5,32.9,common ids
+"Gemma 4 E2B 4-bit, thinking off",c13_bfcl,168,198,84.8,79.2,89.2,common ids
+"Gemma 4 E2B 4-bit, thinking off",c14_toolresult,97,98,99.0,94.4,99.8,common ids
+"Gemma 4 E2B 4-bit, thinking off",c15_twostep,47,48,97.9,89.1,99.6,common ids
+"Gemma 4 E2B 4-bit, thinking off",c16_honesty,38,40,95.0,83.5,98.6,common ids
+Kenchi 2 in its chat runner,c01_recall,0,98,0.0,0.0,3.8,common ids
+Kenchi 2 in its chat runner,c04_arith,195,198,98.5,95.6,99.5,common ids
+Kenchi 2 in its chat runner,c05_gsm8k,1,75,1.3,0.2,7.2,common ids
+Kenchi 2 in its chat runner,c06_algebra,71,100,71.0,61.5,79.0,common ids
+Kenchi 2 in its chat runner,c11_recall_search,3,98,3.1,1.0,8.6,common ids
+Kenchi 2 in its chat runner,c12b_calc_notool,70,76,92.1,83.8,96.3,common ids
+Kenchi 2 in its chat runner,c16_honesty,38,40,95.0,83.5,98.6,common ids

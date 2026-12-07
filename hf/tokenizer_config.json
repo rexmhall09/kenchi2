@@ -1,0 +1,5 @@
+{
+  "auto_map": {"AutoTokenizer": ["tokenization_kenchi.Kenchi2Tokenizer", null]},
+  "tokenizer_class": "Kenchi2Tokenizer",
+  "clean_up_tokenization_spaces": false
+}

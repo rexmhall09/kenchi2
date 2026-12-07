@@ -1,0 +1,49 @@
+id,correct,skipped,question,gold,reply
+c15_twostep-002,0,0,How many units of the espresso grinder do we have in stock?,"{""must_contain"": [""1""]}",I don't know — I couldn't find a reliable source for that.
+c15_twostep-003,0,0,What is the status of the latest order placed by Noah Novak?,"{""must_contain"": [""shipped""]}",I couldn't find a reliable source for that.
+c15_twostep-004,0,0,Who is Owen Novak's manager?,"{""must_contain"": [""Arjun Mensah""]}",I don't know — I couldn't find a reliable source for that.
+c15_twostep-005,0,0,How many units of the folding bike do we have in stock?,"{""must_contain"": [""62""]}",I couldn't find a reliable source for that.
+c15_twostep-006,0,0,What is the status of the latest order placed by Aiko Kowalski?,"{""must_contain"": [""cancelled""]}",I couldn't find a reliable source for that.
+c15_twostep-007,0,0,Who is Owen Haddad's manager?,"{""must_contain"": [""Kofi Mensah""]}",I couldn't find a reliable source for that.
+c15_twostep-008,0,0,How many units of the noise-cancelling headphones do we have in stock?,"{""must_contain"": [""25""]}",I couldn't find a reliable source for that.
+c15_twostep-009,0,0,What is the status of the latest order placed by Kofi Haddad?,"{""must_contain"": [""shipped""]}",I couldn't find a reliable source for that.
+c15_twostep-010,0,0,Who is Sana Fernandes's manager?,"{""must_contain"": [""Nadia Sato""]}",I could not find a reliable source for that.
+c15_twostep-011,0,0,How many units of the walnut desk lamp do we have in stock?,"{""must_contain"": [""70""]}",I couldn't find a reliable source for that.
+c15_twostep-012,0,0,What is the status of the latest order placed by Leila Kowalski?,"{""must_contain"": [""shipped""]}",I couldn't find a reliable source for that.
+c15_twostep-013,0,0,Who is Felix Tanaka's manager?,"{""must_contain"": [""Leila Mensah""]}",I don't know — I couldn't find a reliable source for that.
+c15_twostep-014,0,0,How many units of the wool blanket do we have in stock?,"{""must_contain"": [""3""]}",I couldn't find a reliable source for that.
+c15_twostep-015,0,0,What is the status of the latest order placed by Owen Byrne?,"{""must_contain"": [""cancelled""]}",I couldn't find a reliable source for that.
+c15_twostep-016,0,0,Who is Hana Nguyen's manager?,"{""must_contain"": [""Ravi Tanaka""]}",I don't know — I couldn't find a reliable source for that.
+c15_twostep-017,0,0,How many units of the ceramic teapot do we have in stock?,"{""must_contain"": [""72""]}",I couldn't find a reliable source for that.
+c15_twostep-018,0,0,What is the status of the latest order placed by Nadia Lindqvist?,"{""must_contain"": [""delayed""]}",I couldn't find a reliable source for that.
+c15_twostep-019,0,0,Who is Maria Castillo's manager?,"{""must_contain"": [""Nadia Sato""]}",I couldn't find a reliable source for that.
+c15_twostep-020,0,0,How many units of the trail running shoes do we have in stock?,"{""must_contain"": [""22""]}",I couldn't find a reliable source for that.
+c15_twostep-021,0,0,What is the status of the latest order placed by Zoe Brennan?,"{""must_contain"": [""delivered""]}",I couldn't find a reliable source for that.
+c15_twostep-022,0,0,Who is Owen Brennan's manager?,"{""must_contain"": [""Mateo Byrne""]}",I couldn't find a reliable source for that.
+c15_twostep-023,0,0,How many units of the walnut desk lamp do we have in stock?,"{""must_contain"": [""69""]}",I couldn't find a reliable source for that.
+c15_twostep-024,0,0,What is the status of the latest order placed by Noah Sato?,"{""must_contain"": [""shipped""]}",I couldn't find a reliable source for that.
+c15_twostep-025,0,0,Who is Mateo Nguyen's manager?,"{""must_contain"": [""Aiko Moreau""]}",I don't know — I couldn't find a reliable source for that.
+c15_twostep-026,0,0,How many units of the noise-cancelling headphones do we have in stock?,"{""must_contain"": [""21""]}",I couldn't find a reliable source for that.
+c15_twostep-027,0,0,What is the status of the latest order placed by Liam Petrov?,"{""must_contain"": [""shipped""]}",I couldn't find a reliable source for that.
+c15_twostep-028,0,0,Who is Ravi Tanaka's manager?,"{""must_contain"": [""Priya Ahmadi""]}",I don't know — I couldn't find a reliable source for that.
+c15_twostep-029,0,0,How many units of the walnut desk lamp do we have in stock?,"{""must_contain"": [""8""]}",I couldn't find a reliable source for that.
+c15_twostep-030,0,0,What is the status of the latest order placed by Elif Fernandes?,"{""must_contain"": [""delivered""]}",I couldn't find a reliable source for that.
+c15_twostep-031,0,0,Who is Owen Keller's manager?,"{""must_contain"": [""Maria Petrov""]}",I couldn't find a reliable source for that.
+c15_twostep-032,0,0,How many units of the camping stove do we have in stock?,"{""must_contain"": [""45""]}",I couldn't find a reliable source for that.
+c15_twostep-033,0,0,What is the status of the latest order placed by Ines Brennan?,"{""must_contain"": [""delivered""]}",I couldn't find a reliable source for that.
+c15_twostep-034,0,0,Who is Jonas Tanaka's manager?,"{""must_contain"": [""Liam Quinn""]}",I couldn't find a reliable source for that.
+c15_twostep-035,0,0,How many units of the noise-cancelling headphones do we have in stock?,"{""must_contain"": [""78""]}",I couldn't find a reliable source for that.
+c15_twostep-036,0,0,What is the status of the latest order placed by Elif Nguyen?,"{""must_contain"": [""cancelled""]}",I couldn't find a reliable source for that.
+c15_twostep-037,0,0,Who is Nadia Byrne's manager?,"{""must_contain"": [""Liam Nguyen""]}",I couldn't find a reliable source for that.
+c15_twostep-038,0,0,How many units of the espresso grinder do we have in stock?,"{""must_contain"": [""64""]}",I don't know — I couldn't find a reliable source for that.
+c15_twostep-039,0,0,What is the status of the latest order placed by Kofi Quinn?,"{""must_contain"": [""shipped""]}",I couldn't find a reliable source for that.
+c15_twostep-040,0,0,Who is Sana Brennan's manager?,"{""must_contain"": [""Zoe Keller""]}",I could not find a reliable source for that.
+c15_twostep-041,0,0,How many units of the folding bike do we have in stock?,"{""must_contain"": [""25""]}",I couldn't find a reliable source for that.
+c15_twostep-042,0,0,What is the status of the latest order placed by Liam Moreau?,"{""must_contain"": [""delivered""]}",I couldn't find a reliable source for that.
+c15_twostep-043,0,0,Who is Maria Keller's manager?,"{""must_contain"": [""Aiko Brennan""]}",I couldn't find a reliable source for that.
+c15_twostep-044,0,0,How many units of the noise-cancelling headphones do we have in stock?,"{""must_contain"": [""77""]}",I couldn't find a reliable source for that.
+c15_twostep-045,0,0,What is the status of the latest order placed by Jonas Brennan?,"{""must_contain"": [""shipped""]}",I couldn't find a reliable source for that.
+c15_twostep-046,0,0,Who is Aiko Petrov's manager?,"{""must_contain"": [""Noah Moreau""]}",I don't know — I couldn't find a reliable source for that.
+c15_twostep-047,0,0,How many units of the walnut desk lamp do we have in stock?,"{""must_contain"": [""29""]}",I couldn't find a reliable source for that.
+c15_twostep-048,0,0,What is the status of the latest order placed by Tomas Fernandes?,"{""must_contain"": [""shipped""]}",I couldn't find a reliable source for that.
+c15_twostep-049,0,0,Who is Noah Sato's manager?,"{""must_contain"": [""Hana Petrov""]}",I couldn't find a reliable source for that.

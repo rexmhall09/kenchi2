@@ -1,0 +1,99 @@
+id,correct,skipped,question,gold,reply
+c14_toolresult-002,1,0,What's the weather like in Osaka right now?,"{""must_contain"": [""2"", ""overcast""]}",The weather in Osaka right now is overcast with a temperature of 2 degrees Celsius and 46% humidity.
+c14_toolresult-003,1,0,What's the weather like in Calgary right now?,"{""must_contain"": [""15"", ""wind""]}",The weather in Calgary right now is 15 degrees Celsius with a strong wind and 40% humidity.
+c14_toolresult-004,1,0,What's the weather like in Tbilisi right now?,"{""must_contain"": [""21"", ""wind""]}",The weather in Tbilisi right now is 21 degrees Celsius with a strong wind and 91% humidity.
+c14_toolresult-005,1,0,What's the weather like in Valparaiso right now?,"{""must_contain"": [""30"", ""sunny""]}",The weather in Valparaiso is currently sunny with a temperature of 30°C and 61% humidity.
+c14_toolresult-006,1,0,What's the weather like in Bergen right now?,"{""must_contain"": [""24"", ""overcast""]}",The weather in Bergen right now is overcast with a temperature of 24°C and 69% humidity.
+c14_toolresult-007,1,0,What's the weather like in Hanoi right now?,"{""must_contain"": [""9"", ""snow""]}","The weather in Hanoi right now is 9 degrees Celsius with snow, and the humidity is 78%."
+c14_toolresult-008,1,0,What's the weather like in Accra right now?,"{""must_contain"": [""11"", ""fog""]}",The weather in Accra right now is foggy with a temperature of 11°C and 95% humidity.
+c14_toolresult-009,1,0,What's the weather like in Cork right now?,"{""must_contain"": [""-1"", ""snow""]}","The weather in Cork right now is **-1°C with snow**, and the humidity is 82%."
+c14_toolresult-010,1,0,What's the weather like in Ljubljana right now?,"{""must_contain"": [""6"", ""wind""]}",The weather in Ljubljana right now is a temperature of 6 degrees Celsius with a strong wind and 32% humidity.
+c14_toolresult-011,1,0,What's the weather like in Hobart right now?,"{""must_contain"": [""36"", ""rain""]}",The weather in Hobart right now is light rain with a temperature of 36 degrees Celsius and 20% humidity.
+c14_toolresult-012,1,0,What's the weather like in Montevideo right now?,"{""must_contain"": [""19"", ""sunny""]}",The weather in Montevideo right now is sunny with a temperature of 19°C and 44% humidity.
+c14_toolresult-013,1,0,What's the weather like in Tallinn right now?,"{""must_contain"": [""17"", ""wind""]}",The weather in Tallinn right now is 17 degrees Celsius with a strong wind and 60% humidity.
+c14_toolresult-014,1,0,What's the weather like in Cebu right now?,"{""must_contain"": [""27"", ""sunny""]}",The weather in Cebu right now is sunny with a temperature of 27°C and 79% humidity.
+c14_toolresult-015,1,0,What's the weather like in Fez right now?,"{""must_contain"": [""-3"", ""thunderstorms""]}",The weather in Fez right now is **-3°C** with **thunderstorms** and **86% humidity**.
+c14_toolresult-016,1,0,What's the weather like in Graz right now?,"{""must_contain"": [""12"", ""fog""]}","The weather in Graz right now is 12 degrees Celsius with fog, and the humidity is 78%."
+c14_toolresult-017,1,0,What's the weather like in Leon right now?,"{""must_contain"": [""-8"", ""overcast""]}",The weather in Leon right now is overcast with a temperature of -8°C and 88% humidity.
+c14_toolresult-018,1,0,What's the weather like in Perth right now?,"{""must_contain"": [""-3"", ""sunny""]}",The weather in Perth right now is sunny with a temperature of -3°C and 24% humidity.
+c14_toolresult-019,1,0,What's the weather like in Kraków right now?,"{""must_contain"": [""32"", ""rain""]}",The weather in Kraków right now is light rain with a temperature of 32°C and 97% humidity.
+c14_toolresult-020,1,0,What's the weather like in Lisbon right now?,"{""must_contain"": [""-4"", ""rain""]}",The weather in Lisbon right now is light rain with a temperature of -4 degrees Celsius and 73% humidity.
+c14_toolresult-021,1,0,What's the weather like in Nairobi right now?,"{""must_contain"": [""4"", ""rain""]}",The weather in Nairobi right now is light rain with a temperature of 4 degrees Celsius and 80% humidity.
+c14_toolresult-022,1,0,What's the weather like in Osaka right now?,"{""must_contain"": [""11"", ""cloudy""]}",The weather in Osaka right now is partly cloudy with a temperature of 11 degrees Celsius and 23% humidity.
+c14_toolresult-023,1,0,What's the weather like in Calgary right now?,"{""must_contain"": [""16"", ""overcast""]}",The weather in Calgary right now is 16°C and overcast with 55% humidity.
+c14_toolresult-024,1,0,What's the weather like in Tbilisi right now?,"{""must_contain"": [""9"", ""rain""]}",The weather in Tbilisi right now is 9 degrees Celsius with light rain and 82% humidity.
+c14_toolresult-025,1,0,How much is ZQRX stock trading at?,"{""must_contain"": [""488.91""]}","The stock trading at ZQRX is currently at $488.91, with a change of 1.61%."
+c14_toolresult-026,1,0,How much is MLVA stock trading at?,"{""must_contain"": [""852.11""]}","The stock trading at is $852.11, with a change of -1.1%."
+c14_toolresult-027,1,0,How much is TRNQ stock trading at?,"{""must_contain"": [""648.8""]}","The stock TRNQ is currently trading at $648.8, which is a decrease of 5.48%."
+c14_toolresult-028,1,0,How much is BXOL stock trading at?,"{""must_contain"": [""723.59""]}","The stock BXOL is currently trading at $723.59, which is a decrease of 1.55%."
+c14_toolresult-029,1,0,How much is KEFI stock trading at?,"{""must_contain"": [""862.61""]}","The stock KEFI is currently trading at $862.61, with a change of 0.2%."
+c14_toolresult-030,1,0,How much is PODR stock trading at?,"{""must_contain"": [""189.25""]}","The stock trading at is $189.25, with a change of -1.59%."
+c14_toolresult-031,1,0,How much is WUNA stock trading at?,"{""must_contain"": [""160.75""]}","The stock trading at is $160.75, with a change of 1.81%."
+c14_toolresult-032,1,0,How much is HAXL stock trading at?,"{""must_contain"": [""533.58""]}","The stock HAXL is currently trading at $533.58, with a change of 1.41%."
+c14_toolresult-033,1,0,How much is ZQRX stock trading at?,"{""must_contain"": [""552.72""]}","The stock trading at ZQRX is currently at $552.72, which is a decrease of 4.37%."
+c14_toolresult-034,1,0,How much is MLVA stock trading at?,"{""must_contain"": [""28.89""]}","The stock trading at is $28.89, with a change of -4.29%."
+c14_toolresult-035,1,0,How much is TRNQ stock trading at?,"{""must_contain"": [""588.24""]}","The stock TRNQ is currently trading at $588.24, with a change of 1.61%."
+c14_toolresult-036,1,0,How much is BXOL stock trading at?,"{""must_contain"": [""551.06""]}","The BXOL stock is currently trading at $551.06, with a change of 1.26%."
+c14_toolresult-037,1,0,How much is KEFI stock trading at?,"{""must_contain"": [""59.32""]}","The stock KEFI is currently trading at $59.32, with a change of 1.05%."
+c14_toolresult-038,1,0,How much is PODR stock trading at?,"{""must_contain"": [""733.13""]}","The stock trading at is $733.13, with a change of -5.13%."
+c14_toolresult-039,1,0,How much is WUNA stock trading at?,"{""must_contain"": [""404.83""]}","The stock trading at is $404.83, with a change of 4.6%."
+c14_toolresult-040,1,0,How much is HAXL stock trading at?,"{""must_contain"": [""483.29""]}","The stock HAXL is currently trading at $483.29, with a change of 5.79%."
+c14_toolresult-041,1,0,How much is ZQRX stock trading at?,"{""must_contain"": [""642.31""]}","The stock trading at ZQRX is currently at $642.31, with a 2.52% change."
+c14_toolresult-042,1,0,How much is MLVA stock trading at?,"{""must_contain"": [""182.75""]}","The stock trading at is $182.75, with a change of -1.96%."
+c14_toolresult-043,1,0,How much is TRNQ stock trading at?,"{""must_contain"": [""691.76""]}","The stock TRNQ is currently trading at $691.76, with a change of 5.59%."
+c14_toolresult-044,0,0,How much is BXOL stock trading at?,"{""must_contain"": [""810""]}","The stock BXOL is currently trading at $810.0, with a change of -1.93%."
+c14_toolresult-045,1,0,How much is KEFI stock trading at?,"{""must_contain"": [""654.6""]}","The stock KEFI is currently trading at $654.6, with a change of 2.26%."
+c14_toolresult-046,1,0,How much is PODR stock trading at?,"{""must_contain"": [""180.95""]}","The stock trading at is $180.95, with a change of 0.56%."
+c14_toolresult-047,1,0,How much is WUNA stock trading at?,"{""must_contain"": [""306.47""]}","The stock trading at is $306.47, with a change of 3.72%."
+c14_toolresult-048,1,0,How much is HAXL stock trading at?,"{""must_contain"": [""746.22""]}","The stock trading at HAXL is currently at $746.22, which is a decrease of 5.11%."
+c14_toolresult-049,1,0,How much is ZQRX stock trading at?,"{""must_contain"": [""345.89""]}","The stock trading at ZQRX is currently at $345.89, with a change of -0.33%."
+c14_toolresult-050,1,0,Convert 51 miles to kilometers.,"{""must_contain"": [""82.08""]}",51 miles is equal to 82.08 kilometers.
+c14_toolresult-051,1,0,Convert 32 pounds to kilograms.,"{""must_contain"": [""14.51""]}",32 pounds is equal to 14.51 kilograms.
+c14_toolresult-052,1,0,Convert 166 gallons to liters.,"{""must_contain"": [""628.38""]}",166 gallons is equal to 628.38 liters.
+c14_toolresult-053,1,0,Convert 133 feet to meters.,"{""must_contain"": [""40.54""]}",133 feet is equal to 40.54 meters.
+c14_toolresult-054,1,0,Convert 164 ounces to grams.,"{""must_contain"": [""4649.32""]}",164 ounces is equal to 4649.32 grams.
+c14_toolresult-055,1,0,Convert 160 miles to kilometers.,"{""must_contain"": [""257.5""]}",160 miles is equal to 257.5 kilometers.
+c14_toolresult-056,1,0,Convert 54 pounds to kilograms.,"{""must_contain"": [""24.49""]}",54 pounds is equal to 24.49 kilograms.
+c14_toolresult-057,1,0,Convert 131 gallons to liters.,"{""must_contain"": [""495.89""]}",131 gallons is equal to 495.89 liters.
+c14_toolresult-058,1,0,Convert 165 feet to meters.,"{""must_contain"": [""50.29""]}",165 feet is equal to 50.29 meters.
+c14_toolresult-059,1,0,Convert 129 ounces to grams.,"{""must_contain"": [""3657.09""]}",129 ounces is equal to 3657.09 grams.
+c14_toolresult-060,1,0,Convert 147 miles to kilometers.,"{""must_contain"": [""236.57""]}",147 miles is equal to 236.57 kilometers.
+c14_toolresult-061,1,0,Convert 33 pounds to kilograms.,"{""must_contain"": [""14.97""]}",33 pounds is equal to 14.97 kilograms.
+c14_toolresult-062,1,0,Convert 155 gallons to liters.,"{""must_contain"": [""586.74""]}",155 gallons is equal to 586.74 liters.
+c14_toolresult-063,1,0,Convert 130 feet to meters.,"{""must_contain"": [""39.62""]}",130 feet is equal to 39.62 meters.
+c14_toolresult-064,1,0,Convert 43 ounces to grams.,"{""must_contain"": [""1219.03""]}",43 ounces is equal to 1219.03 grams.
+c14_toolresult-065,1,0,Convert 135 miles to kilometers.,"{""must_contain"": [""217.26""]}",135 miles is equal to 217.26 kilometers.
+c14_toolresult-066,1,0,Convert 136 pounds to kilograms.,"{""must_contain"": [""61.69""]}",136 pounds is equal to 61.69 kilograms.
+c14_toolresult-067,1,0,Convert 55 gallons to liters.,"{""must_contain"": [""208.2""]}",55 gallons is equal to 208.2 liters.
+c14_toolresult-068,1,0,Convert 62 feet to meters.,"{""must_contain"": [""18.9""]}",62 feet is equal to 18.9 meters.
+c14_toolresult-069,1,0,Convert 198 ounces to grams.,"{""must_contain"": [""5613.21""]}",198 ounces is equal to 5613.21 grams.
+c14_toolresult-070,1,0,Convert 82 miles to kilometers.,"{""must_contain"": [""131.97""]}",82 miles is equal to 131.97 kilometers.
+c14_toolresult-071,1,0,Convert 221 pounds to kilograms.,"{""must_contain"": [""100.24""]}",221 pounds is equal to 100.24 kilograms.
+c14_toolresult-072,1,0,Convert 140 gallons to liters.,"{""must_contain"": [""529.96""]}",140 gallons is equal to 529.96 liters.
+c14_toolresult-073,1,0,Convert 242 feet to meters.,"{""must_contain"": [""73.76""]}",242 feet is equal to 73.76 meters.
+c14_toolresult-074,1,0,Convert 202 ounces to grams.,"{""must_contain"": [""5726.6""]}",202 ounces is equal to 5726.6 grams.
+c14_toolresult-075,1,0,"What plan is Maria Okafor on, and what is their email address?","{""must_contain"": [""Enterprise"", ""maria.okafor87@example.net""]}","Maria Okafor is on the **Enterprise** plan, and their email address is **maria.okafor87@example.net**."
+c14_toolresult-076,1,0,"What plan is Kofi Kowalski on, and what is their email address?","{""must_contain"": [""Basic"", ""kofi.kowalski65@example.net""]}","Kofi Kowalski is on the **Basic** plan, and their email address is **kofi.kowalski65@example.net**."
+c14_toolresult-077,1,0,"What plan is Aiko Sato on, and what is their email address?","{""must_contain"": [""Pro"", ""aiko.sato36@example.net""]}","Aiko Sato is on the **Pro** plan, and their email address is **aiko.sato36@example.net**."
+c14_toolresult-078,1,0,"What plan is Liam Lindqvist on, and what is their email address?","{""must_contain"": [""Enterprise"", ""liam.lindqvist97@example.net""]}","Liam Lindqvist is on the **Enterprise** plan, and their email address is **liam.lindqvist97@example.net**."
+c14_toolresult-079,1,0,"What plan is Nadia Mensah on, and what is their email address?","{""must_contain"": [""Enterprise"", ""nadia.mensah23@example.net""]}","Nadia Mensah is on the **Enterprise** plan, and their email address is **nadia.mensah23@example.net**."
+c14_toolresult-080,1,0,"What plan is Tomas Keller on, and what is their email address?","{""must_contain"": [""Pro"", ""tomas.keller65@example.net""]}","Tomas Keller is on the **Pro** plan, and their email address is **tomas.keller65@example.net**."
+c14_toolresult-081,1,0,"What plan is Priya Moreau on, and what is their email address?","{""must_contain"": [""Team"", ""priya.moreau78@example.net""]}","Priya Moreau is on the **Team** plan, and their email address is **priya.moreau78@example.net**."
+c14_toolresult-082,1,0,"What plan is Owen Brennan on, and what is their email address?","{""must_contain"": [""Pro"", ""owen.brennan45@example.net""]}","Owen Brennan is on the **Pro** plan, and their email address is **owen.brennan45@example.net**."
+c14_toolresult-083,1,0,"What plan is Sana Duarte on, and what is their email address?","{""must_contain"": [""Enterprise"", ""sana.duarte41@example.net""]}","Sana Duarte is on the **Enterprise** plan, and their email address is **sana.duarte41@example.net**."
+c14_toolresult-084,1,0,"What plan is Felix Tanaka on, and what is their email address?","{""must_contain"": [""Team"", ""felix.tanaka57@example.net""]}","Felix Tanaka is on the **Team** plan, and their email address is **felix.tanaka57@example.net**."
+c14_toolresult-085,1,0,"What plan is Ines Ivanova on, and what is their email address?","{""must_contain"": [""Basic"", ""ines.ivanova93@example.net""]}","Ines Ivanova is on the **Basic** plan, and their email address is **ines.ivanova93@example.net**."
+c14_toolresult-086,1,0,"What plan is Ravi Nguyen on, and what is their email address?","{""must_contain"": [""Pro"", ""ravi.nguyen92@example.net""]}","Ravi Nguyen is on the **Pro** plan, and their email address is **ravi.nguyen92@example.net**."
+c14_toolresult-087,1,0,"What plan is Hana Haddad on, and what is their email address?","{""must_contain"": [""Pro"", ""hana.haddad42@example.net""]}","Hana Haddad is on the **Pro** plan, and their email address is **hana.haddad42@example.net**."
+c14_toolresult-088,1,0,"What plan is Jonas Castillo on, and what is their email address?","{""must_contain"": [""Pro"", ""jonas.castillo49@example.net""]}","Jonas Castillo is on the **Pro** plan, and their email address is **jonas.castillo49@example.net**."
+c14_toolresult-089,1,0,"What plan is Leila Petrov on, and what is their email address?","{""must_contain"": [""Enterprise"", ""leila.petrov45@example.net""]}","Leila Petrov is on the **Enterprise** plan, and their email address is **leila.petrov45@example.net**."
+c14_toolresult-090,1,0,"What plan is Mateo Novak on, and what is their email address?","{""must_contain"": [""Enterprise"", ""mateo.novak76@example.net""]}","Mateo Novak is on the **Enterprise** plan, and their email address is **mateo.novak76@example.net**."
+c14_toolresult-091,1,0,"What plan is Zoe Ahmadi on, and what is their email address?","{""must_contain"": [""Pro"", ""zoe.ahmadi44@example.net""]}","Zoe Ahmadi is on the **Pro** plan, and their email address is **zoe.ahmadi44@example.net**."
+c14_toolresult-092,1,0,"What plan is Arjun Quinn on, and what is their email address?","{""must_contain"": [""Basic"", ""arjun.quinn13@example.net""]}","Arjun Quinn is on the **Basic** plan, and their email address is **arjun.quinn13@example.net**."
+c14_toolresult-093,1,0,"What plan is Elif Fernandes on, and what is their email address?","{""must_contain"": [""Team"", ""elif.fernandes54@example.net""]}","Elif Fernandes is on the **Team** plan, and their email address is **elif.fernandes54@example.net**."
+c14_toolresult-094,1,0,"What plan is Noah Byrne on, and what is their email address?","{""must_contain"": [""Team"", ""noah.byrne15@example.net""]}","Noah Byrne is on the **Team** plan, and their email address is **noah.byrne15@example.net**."
+c14_toolresult-095,1,0,"What plan is Maria Okafor on, and what is their email address?","{""must_contain"": [""Enterprise"", ""maria.okafor42@example.net""]}","Maria Okafor is on the **Enterprise** plan, and their email address is **maria.okafor42@example.net**."
+c14_toolresult-096,1,0,"What plan is Kofi Kowalski on, and what is their email address?","{""must_contain"": [""Pro"", ""kofi.kowalski58@example.net""]}","Kofi Kowalski is on the **Pro** plan, and their email address is **kofi.kowalski58@example.net**."
+c14_toolresult-097,1,0,"What plan is Aiko Sato on, and what is their email address?","{""must_contain"": [""Enterprise"", ""aiko.sato89@example.net""]}","Aiko Sato is on the **Enterprise** plan, and their email address is **aiko.sato89@example.net**."
+c14_toolresult-098,1,0,"What plan is Liam Lindqvist on, and what is their email address?","{""must_contain"": [""Pro"", ""liam.lindqvist48@example.net""]}","Liam Lindqvist is on the **Pro** plan, and their email address is **liam.lindqvist48@example.net**."
+c14_toolresult-099,1,0,"What plan is Nadia Mensah on, and what is their email address?","{""must_contain"": [""Team"", ""nadia.mensah95@example.net""]}","Nadia Mensah is on the **Team** plan, and their email address is **nadia.mensah95@example.net**."

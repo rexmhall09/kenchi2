@@ -1,0 +1,101 @@
+id,correct,skipped,question,gold,reply
+c06_algebra-000,0,0,Solve for x: -5x - 24 = -39,"{""x"": 3}","{'arguments x: -5*x - 24 = -39""} ' End your reply with the final answer on its own line as 'Answer: <value>."
+c06_algebra-001,0,0,Solve for x: 5x + 10 = 65,"{""x"": 11}","{'arguments x: 5*x + 10 = 65""} x: 5*x + 10 = 65."
+c06_algebra-002,0,0,Solve for x: -3x - 3 = -2x - 17,"{""x"": 14}","{'arguments x: -3*x - 3 = -2*x - 17""} ' End your reply with the final answer on its own line as ' '}"
+c06_algebra-003,0,0,Solve for x: -3x + 28 = 1x + 16,"{""x"": 3}","{'arguments x: -3*x + 28 = 1*x + 16""} 'Answer: <value>."
+c06_algebra-004,0,0,Solve for x: -5x + 1 = -54,"{""x"": 11}","{'arguments x: -5*x + 1 = -54""} ' End your reply with the final answer on its own line as 'Answer: <value>."
+c06_algebra-005,0,0,Solve for x: -7x - 11 = -67,"{""x"": 8}",{'arguments x: -7*x - 11 = -67'} ' End your reply with the final answer on its own line as 'Answer:'
+c06_algebra-006,0,0,Solve for x: 4x + 21 = 73,"{""x"": 13}","{'arguments x: 4*x + 21 = 73""} ' End your reply with the final answer on its own line as ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' '"
+c06_algebra-007,0,0,Solve for x: -1x + 18 = -4x + 15,"{""x"": -1}","{'arguments x: -1*x + 18 = -4*x + 15""} 'value x'} 'time'}"
+c06_algebra-008,0,0,Solve for x: -5x - 17 = -3x - 37,"{""x"": 10}","{'arguments x: -5*x - 17 = -3*x - 37""} x: -5x - 17 = -3."
+c06_algebra-009,0,0,Solve for x: 8x + 28 = 4,"{""x"": -3}",{'arguments x: 8*x + 28 = 4'}
+c06_algebra-010,0,0,Solve for x: 4x - 3 = 41,"{""x"": 11}",{'arguments x: 4*x - 3 = 41. End your reply with the final answer on its own line as 'Answer:'
+c06_algebra-011,0,0,Solve for x: -3x - 5 = -14,"{""x"": 3}","{'arguments x: -3*x - 5 = -14""} ' End your reply with the final answer on its own line as 'Answer: <value>."
+c06_algebra-012,0,0,Solve for x: -7x + 3 = -53,"{""x"": 8}","{'arguments x: -7*x + 3 = -53""} ' End your reply with the final answer on its own line as 'Answer: <value>."
+c06_algebra-013,0,0,Solve for x: 8x - 15 = -3x + 117,"{""x"": 12}","{'arguments x: 8*x - 15 = -3*x + 117""} ' End your reply with the final answer on its own line as ' '}"
+c06_algebra-014,0,0,Solve for x: 3x + 22 = 31,"{""x"": 3}","{'arguments x: 3*x + 22 = 31'} 'Answer:'ll 3*x + 22 = 31'} 'Answer: <value>""""}"
+c06_algebra-015,0,0,Solve for x: 4x - 17 = -29,"{""x"": -3}",{'arguments x: 4*x - 17 = -29. End your reply with the final answer on its own line as 'Answer: What is the problem with you?
+c06_algebra-016,0,0,Solve for x: 7x + 20 = 62,"{""x"": 6}","{'arguments x: 7*x + 20 = 62""} x: 7*x + 20 = 62."
+c06_algebra-017,0,0,Solve for x: 3x + 29 = 62,"{""x"": 11}","{'arguments x: 3*x + 29 = 62""} x: 3*x + 29 = 62."
+c06_algebra-018,0,0,Solve for x: -3x - 2 = -4x + 7,"{""x"": 9}","{'arguments x: -3*x - 2 = -4*x + 7""} 'Answer: <value>."
+c06_algebra-019,0,0,Solve for x: -7x + 9 = 2,"{""x"": 1}","{'arguments x: -7*x + 9 = 2""} x: -7*x + 9 = 2""}"
+c06_algebra-020,0,0,Solve for x: -7x - 13 = -69,"{""x"": 8}",{'arguments x: -7*x - 13 = -69'} ' End your reply with the final answer on its own line as 'Answer:'
+c06_algebra-021,0,0,Solve for x: -2x + 21 = -1x + 19,"{""x"": 2}","{'arguments x: -2*x + 21 = -1*x + 19""} ' End your reply with the final answer on its own line as 'Answer: <value>""x + 2*x + 21 = -1""} '."
+c06_algebra-022,0,0,Solve for x: -8x + 10 = 3x + 65,"{""x"": -5}","{'arguments x: -8*x + 10 = 3*x + 65""} x: -8*x + 10 = 3*x + 65""} x: -8x + 10 = 3x + 65."
+c06_algebra-023,0,0,Solve for x: -2x + 19 = 4x + 91,"{""x"": -12}","{'arguments x: -2*x + 19 = 4*x + 91""} x: -2*x + 19 = 4*x + 91""}"
+c06_algebra-024,0,0,Solve for x: 5x + 8 = -3x + 16,"{""x"": 1}","{'arguments x: 5*x + 8 = -3*x + 16""} 'Answer: <value>."
+c06_algebra-025,0,0,Solve for x: 3x - 30 = 0,"{""x"": 10}",{'arguments x: 3*x - 30 = 0'} x: 3*x - 30 = 0.
+c06_algebra-026,0,0,Solve for x: -1x + 27 = 23,"{""x"": 4}","{'arguments x: -1*x + 27 = 23""} x: -1*x + 27 = 23."
+c06_algebra-027,0,0,Solve for x: -7x - 7 = -56,"{""x"": 7}",{'arguments x: -7*x - 7 = -56'}
+c06_algebra-028,0,0,Solve for x: 4x - 4 = -2x + 62,"{""x"": 11}","{'arguments x: 4*x - 4 = -2*x + 62""} 'Answer: <value>."
+c06_algebra-029,0,0,Solve for x: 2x - 25 = 5x - 52,"{""x"": 9}","{'arguments x: 2*x - 25 = 5*x - 52""} x: 2*x - 25 = 5*x - 52."
+c06_algebra-030,0,0,Solve for x: 2x + 24 = 24,"{""x"": 0}",{'arguments x: 2*x + 24 = 24'} x: 2*x + 24 = 24.
+c06_algebra-031,0,0,Solve for x: 5x + 29 = 3x + 13,"{""x"": -8}","{'arguments x: 5*x + 29 = 3*x + 13""} x + 13 = 16}"" If x = 5, x + 29 = 3."
+c06_algebra-032,0,0,Solve for x: 8x - 24 = -32,"{""x"": -1}",{'arguments x: 8*x - 24 = -32. End your reply with the final answer on its own line as 'Answer:'
+c06_algebra-033,0,0,Solve for x: -8x + 22 = 62,"{""x"": -5}",{'arguments x: -8*x + 22 = 62'}
+c06_algebra-034,0,0,Solve for x: -8x - 30 = -1x - 107,"{""x"": 11}","{'arguments x: -8*x - 30 = -1*x - 107""} x: -8*x - 30 = -1*x - 107."
+c06_algebra-035,0,0,Solve for x: -9x + 11 = 47,"{""x"": -4}",{'arguments x: -9*x + 11 = 47'}
+c06_algebra-036,0,0,Solve for x: -2x + 22 = -8,"{""x"": 15}","{'arguments x: -2*x + 22 = -8""} ' End your reply with the final answer on its own line as 'Answer: <value>."
+c06_algebra-037,0,0,Solve for x: 7x - 15 = 90,"{""x"": 15}","{'arguments x: 7*x - 15 = 90""} x: 7*x - 15 = 90."
+c06_algebra-038,0,0,Solve for x: -5x + 17 = 22,"{""x"": -1}",{'arguments x: -5*x + 17 = 22. End your reply with the final answer on its own line as 'Answer:'
+c06_algebra-039,0,0,Solve for x: -6x - 22 = 5x - 187,"{""x"": 15}","{'arguments x: -6*x - 22 = 5*x - 187""} x: -6x - 22 = 5*x - 187."
+c06_algebra-040,0,0,Solve for x: 6x + 1 = -2x + 81,"{""x"": 10}","{'arguments x: 6*x + 1 = -2*x + 81""} 'Answer: <value>."
+c06_algebra-041,0,0,Solve for x: -9x - 16 = 3x + 128,"{""x"": -12}","{'arguments x: -9*x - 16 = 3*x + 128""} ' End your reply with the final answer on its own line as ' '}"
+c06_algebra-042,0,0,Solve for x: 8x - 15 = 5x + 12,"{""x"": 9}","{'arguments x: 8*x - 15 = 5*x + 12""} x: 8*x - 15 = 5*x + 12."
+c06_algebra-043,0,0,Solve for x: 4x + 20 = -2x + 98,"{""x"": 13}","{'arguments x: 4*x + 20 = -2*x + 98""} x + 98 = 100."
+c06_algebra-044,0,0,Solve for x: -5x + 2 = 42,"{""x"": -8}","{'arguments x: -5*x + 2 = 42""} x: -5*x + 2 = 42."
+c06_algebra-045,0,0,Solve for x: 8x + 16 = 6x + 22,"{""x"": 3}","{'arguments x: 8*x + 16 = 6*x + 22""} x: 8*x + 16 = 6*x + 22""} x: 8*x + 16 = 6*x + 22."
+c06_algebra-046,0,0,Solve for x: -5x + 17 = 27,"{""x"": -2}",{'arguments x: -5*x + 17 = 27'}
+c06_algebra-047,0,0,Solve for x: 2x + 11 = 4x - 5,"{""x"": 8}","{'arguments x: 2*x + 11 = 4*x - 5""} 'Answer: <value>."
+c06_algebra-048,0,0,Solve for x: -5x + 25 = 75,"{""x"": -10}","{'arguments x: -5*x + 25 = 75""} x: -5*x + 25 = 75."
+c06_algebra-049,0,0,Solve for x: 7x - 6 = 92,"{""x"": 14}","{'arguments x: 7*x - 6 = 92""} x: 7*x - 6 = 92."
+c06_algebra-050,0,0,Solve for x: -2x + 21 = -5,"{""x"": 13}","{'arguments x: -2*x + 21 = -5""}"
+c06_algebra-051,0,0,Solve for x: -3x - 25 = -67,"{""x"": 14}","{'arguments x: -3*x - 25 = -67""} ' End your reply with the final answer on its own line as 'Answer: <value>."
+c06_algebra-052,0,0,Solve for x: 4x - 25 = -2x + 41,"{""x"": 11}","{'arguments x: 4*x - 25 = -2*x + 41""} x + 41 = 7*x - 41."
+c06_algebra-053,0,0,Solve for x: 5x - 28 = -6x - 39,"{""x"": -1}","{'arguments x: 5*x - 28 = -6*x - 39""} x: 5*x - 28 = -6*x - 39."
+c06_algebra-054,0,0,Solve for x: -5x + 9 = 1x - 81,"{""x"": 15}","{'arguments x: -5*x + 9 = 1*x - 81""} ' End your reply with the final answer on its own line as '_x - 81_'}"
+c06_algebra-055,0,0,Solve for x: 3x + 30 = -6x - 6,"{""x"": -4}","{'arguments x: 3*x + 30 = -6*x - 6""} 'Answer: <value>."
+c06_algebra-056,0,0,Solve for x: -9x - 20 = 2x - 75,"{""x"": 5}","{'arguments x: -9*x - 20 = 2*x - 75""} x - 75}"
+c06_algebra-057,0,0,Solve for x: 3x + 12 = -12,"{""x"": -8}",{'arguments x: 3*x + 12 = -12'} 'Answer:'llow(3*x + 12 = -12)'} '(3*x + 12 = -12)'}
+c06_algebra-058,0,0,Solve for x: -5x + 6 = -34,"{""x"": 8}","{'arguments x: -5*x + 6 = -34""} ' End your reply with the final answer on its own line as 'Answer: <value>."
+c06_algebra-059,0,0,Solve for x: -1x + 24 = 5x + 12,"{""x"": 2}","{'arguments x: -1*x + 24 = 5*x + 12""} ': -1*x + 24 = 5*x + 12'} ': -1*x + 24 = 5*x + 12'} ': -1*x + 24 = 5*x + 12"
+c06_algebra-060,0,0,Solve for x: -9x - 2 = 4x - 2,"{""x"": 0}","{'arguments x: -9*x - 2 = 4*x - 2""} '-9*x - 2 = 40'."
+c06_algebra-061,0,0,Solve for x: -6x - 22 = 8,"{""x"": -5}",{'arguments x: -6*x - 22 = 8'}
+c06_algebra-062,0,0,Solve for x: -4x - 9 = 6x - 159,"{""x"": 15}","{'arguments x: -4*x - 9 = 6*x - 159""} x: -4x - 9 = 6x - 159."
+c06_algebra-063,0,0,Solve for x: -2x - 18 = -2,"{""x"": -8}","{'arguments x: -2*x - 18 = -2""}"
+c06_algebra-064,0,0,Solve for x: 8x - 24 = 1x - 31,"{""x"": -1}","{'arguments x: 8*x - 24 = 1*x - 31""} x - 31 = 3."
+c06_algebra-065,0,0,Solve for x: 2x - 16 = 12,"{""x"": 14}",{'arguments x: 2*x - 16 = 12'}
+c06_algebra-066,0,0,Solve for x: 9x + 2 = -25,"{""x"": -3}","{'arguments x: 9*x + 2 = -25""} x: 9*x + 2 = -25."
+c06_algebra-068,0,0,Solve for x: -2x - 20 = -1x - 32,"{""x"": 12}","{'arguments x: -2*x - 20 = -1*x - 32""} x: -2*x - 20 = -1x - 32."
+c06_algebra-069,0,0,Solve for x: 7x - 28 = -6x + 154,"{""x"": 14}","{'arguments x: 7*x - 28 = -6*x + 154""} x: 7*x - 28 = -6*x + 154""}"
+c06_algebra-070,0,0,Solve the system of equations for x and y: -3x - 5y = -1 5x + 4y = 32,"{""x"": 12, ""y"": -7}",{'arguments '3x - 5y = -1'} '3*x + 4*y = 32'}
+c06_algebra-071,0,0,Solve the system of equations for x and y: 2x - y = 1 x - y = -1,"{""x"": 2, ""y"": 3}",{'arguments ' y = 1} ' y = 1.
+c06_algebra-072,0,0,Solve the system of equations for x and y: -x - y = 1 2x - 4y = -20,"{""x"": -4, ""y"": 3}",{'arguments ' x ' y = 1; y = y = 2}}}}}}
+c06_algebra-073,0,0,Solve the system of equations for x and y: -3x - 3y = -12 4x + 3y = 9,"{""x"": -3, ""y"": 7}",{'arguments '3} ' 3*x + 3*y = -12.
+c06_algebra-074,0,0,Solve the system of equations for x and y: -5x - 2y = 31 -4x + 5y = 71,"{""x"": -9, ""y"": 7}","{'arguments>""(3)""(3 + 5)""}""}"" that is, '5*x - 2*y = 31'}"" If x = y, x y = 5."
+c06_algebra-075,0,0,Solve the system of equations for x and y: 2x - 3y = -21 3x - 5y = -32,"{""x"": -9, ""y"": 1}",{'arguments>' 2*x - 3*y = -21}>\text{2}>\text{3}>\text{5} = 2.
+c06_algebra-076,0,0,Solve the system of equations for x and y: -5x - 3y = -8 -5x + 4y = 69,"{""x"": -5, ""y"": 11}","{'arguments>""(3)""(3)""}"""
+c06_algebra-077,0,0,Solve the system of equations for x and y: -4x + 3y = 11 x + 5y = 49,"{""x"": 4, ""y"": 9}",{'arguments ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' '
+c06_algebra-078,0,0,Solve the system of equations for x and y: -x + y = 8 -5x + y = 28,"{""x"": -5, ""y"": 3}","{'arguments>""(), '5*x + y = 8""} '5'} '5*x + y = 28'}"
+c06_algebra-079,0,0,Solve the system of equations for x and y: -3x - 5y = 13 2x - 5y = 33,"{""x"": 4, ""y"": -5}",{'arguments '3x - 5y = 13} ' Solve for the system of equations for x and y: -3*x - 5*y = 13.
+c06_algebra-080,0,0,Solve the system of equations for x and y: 5x + y = 38 -x - 3y = 12,"{""x"": 9, ""y"": -7}","{'arguments>'x> y>38}>x - 3*y = 12""}"
+c06_algebra-081,0,0,Solve the system of equations for x and y: -x + 4y = -1 -2x + y = -2,"{""x"": 1, ""y"": 0}","{'arguments>""(-x + 4*y = -1)""}""}"" that is, ""x + 4*y = -1""}"
+c06_algebra-082,0,0,Solve the system of equations for x and y: 4x - 4y = -16 -5x - 5y = -30,"{""x"": 1, ""y"": 5}","{'arguments>'5*x - 4*y = -16""} '5'} ' y' '5'}"
+c06_algebra-083,0,0,Solve the system of equations for x and y: 4x + 4y = 8 3x - 4y = -43,"{""x"": -5, ""y"": 7}",{'arguments ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' '
+c06_algebra-084,0,0,Solve the system of equations for x and y: 5x + y = 9 5x + 5y = -15,"{""x"": 3, ""y"": -6}",{'arguments ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' '
+c06_algebra-085,0,0,Solve the system of equations for x and y: -3x + 3y = 18 -4x - 3y = 17,"{""x"": -5, ""y"": 1}","{'arguments>""(3*x + 3*y)> 3""}>0."
+c06_algebra-086,0,0,Solve the system of equations for x and y: -4x - y = 24 -x - 2y = 20,"{""x"": -4, ""y"": -8}",{'arguments ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' '
+c06_algebra-087,0,0,Solve the system of equations for x and y: x - 3y = 14 3x - 2y = 35,"{""x"": 11, ""y"": -1}",{'arguments ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' '
+c06_algebra-088,0,0,Solve the system of equations for x and y: x - 2y = 2 -3x - 4y = 34,"{""x"": -6, ""y"": -4}",{'arguments '3} '3*x - 2*y = 2; -3*x - 4*y = 34.
+c06_algebra-089,0,0,Solve the system of equations for x and y: 4x - 5y = -7 -5x + 2y = 30,"{""x"": -8, ""y"": -5}","{'arguments>'5*x - 5*y = -7""}"
+c06_algebra-090,0,0,Solve the system of equations for x and y: 3x + 3y = 12 -3x + 4y = 16,"{""x"": 0, ""y"": 4}","{'arguments>""(3*x + 3*y = 12)""}""}"""
+c06_algebra-091,0,0,Solve the system of equations for x and y: -5x + y = -44 2x + 2y = 44,"{""x"": 11, ""y"": 11}","{'arguments>""(3*x + y = -44)""}""}"" that is, 3*x + y = -44""}"
+c06_algebra-092,0,0,Solve the system of equations for x and y: -2x + 2y = 14 -4x + y = 34,"{""x"": -9, ""y"": -2}","{'arguments>""(3*x + 2*y)""}"" 2*x + 2*y = 14""}"
+c06_algebra-093,0,0,Solve the system of equations for x and y: 4x - 4y = -20 -5x + 4y = 25,"{""x"": -5, ""y"": 0}","{'arguments>""(4*x - 4*y = -20) '} '} '."
+c06_algebra-094,0,0,Solve the system of equations for x and y: 5x - 3y = 51 5x + 4y = 37,"{""x"": 9, ""y"": -2}",{'arguments ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' '
+c06_algebra-095,0,0,Solve the system of equations for x and y: -3x + 4y = 71 x + 2y = 13,"{""x"": -9, ""y"": 11}","{'arguments>""(3*x + 4*y = 71) ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' '"
+c06_algebra-096,0,0,Solve the system of equations for x and y: x + 5y = 47 3x - 4y = -11,"{""x"": 7, ""y"": 8}",{'arguments ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' '
+c06_algebra-097,0,0,Solve the system of equations for x and y: x + 2y = 2 3x + y = 11,"{""x"": 4, ""y"": -1}","{'arguments>'arguments>""x + 2*y = 2""}>\text{2}""}"
+c06_algebra-098,0,0,Solve the system of equations for x and y: -x + 3y = -28 3x + 3y = -24,"{""x"": 1, ""y"": -9}","{'arguments>""(2)""}""x + 3*y = -28""}"
+c06_algebra-099,0,0,Solve the system of equations for x and y: 2x + 2y = -10 4x + 3y = -21,"{""x"": -6, ""y"": 1}",{'arguments>'''''''''''''''''''''''
+c06_algebra-067,0,0,Solve for x: -3x - 12 = -45,"{""x"": 11}","{'arguments x: -3*x - 12 = -45""} ' End your reply with the final answer on its own line as 'Answer: <value>""(-3)*x - 12 = -45""} ' End your reply with the final answer on its own line as 'Answer: <value>""(-3)*x - 12 = -45""} ' End your reply with the final answer on its own line as 'Answer: <value>""(-3)*x - 12 = -45""} ' End your reply with the final answer on its own line as 'Answer: <value>""(-3)*x - 12 = -45""} ' End your reply with the final answer on its own line as 'Answer: <value>""(-3)*x - 12 = -45""} ' End your reply with the final answer on its own line as 'Answer: <value>""(-3)*x - 12 = -45""} ' End your reply with the final answer on its own line as 'Answer: <value>""(-3)*x - 12 = -45""} ' End your reply with the final answer on its own line as 'Answer: <value>""(-3)*x - 12 = -45""} ' End your reply with the final answer on its own line as 'Answer: <value>""(-3)*x - 12 = -45""} ' End your reply with the final answer on its own line as 'Answer: <value>""(-3)*x - 12 = -45""} ' End your reply with the final answer on its own line as 'Answer: <value>""(-3)*x - 12 = -45""} ' End your reply with the final answer on its own line as 'Answer: <value>""(-3)*x - 12 = -45""} ' End your reply with the final answer on its own line as 'Answer: <value>""(-3)*x - 12 = -45""} ' End your reply with the final answer on its own line as 'Answer: <value>""(-3)*x - 12 = -45""} ' End your reply with the final answer on its own line as 'Answer: <value>""(-3)*x - 12 = -45""} ' End your reply with the final answer on its own line as 'Answer: <value>""(-3)*x - 12 = -45""} ' End your reply with the final answer on its own line as 'Answer: <value>""(-3)*x - 12 = -45""} ' End your reply with the final answer on its own line as 'Answer: <value>""(-3)*x - 12 = -45""} ' End your reply with the final answer on its own line as 'Answer: <value>""(-3)*x - 12 = -45""} ' End your reply with the final answer on its own line as 'Answer: <value>""(-3)*x - 12 = -45""} ' End your reply with the final answer on its own line as 'Answer:  …"

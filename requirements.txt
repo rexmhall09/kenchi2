@@ -1,0 +1,13 @@
+# Run the models (chat.sh, run.py, serve.py). Tested with torch 2.3.1, numpy 1.26.4, sentencepiece 0.2.3,
+# safetensors 0.5.3 on Python 3.10.
+numpy
+sentencepiece
+safetensors
+torch
+# Optional:
+#   mlx           Apple Silicon: much faster chat and server (tested with 0.29.4)
+#   transformers  the Hugging Face loader in hf/ (tested with 4.41.2)
+#   pytest        the tests
+#   pyarrow       bench/build_items.py
+#   spacy + en_core_web_sm 3.8.0, zstandard   the redaction and corpus pipeline in train/
+#   jsonschema    train/sft_tools_generic.py
